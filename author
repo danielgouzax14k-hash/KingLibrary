@@ -1,0 +1,27 @@
+{
+  "name": "Author",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "biography": {
+      "type": "string"
+    },
+    "short_bio": {
+      "type": "string"
+    },
+    "nationality": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}
